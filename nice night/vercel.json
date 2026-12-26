@@ -1,4 +1,0 @@
-{
-  "rewrites": [{ "source": "/_blob/:id", "destination": "/api/blob?id=:id" }],
-  "functions": { "api/blob.js": { "includeFiles": "blobs/**" } }
-}
